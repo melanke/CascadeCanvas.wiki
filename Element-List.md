@@ -1,8 +1,8 @@
 * list.selection
 * list.length
 
-* [[list.each( )]]
 * [[list.e( )]]
+* [[list.each( )]]
 * [[list.asArray( )]]
 * [[list.sort( )]]
 * [[list.search( )]]
