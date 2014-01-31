@@ -11,6 +11,6 @@
 ### [[GameLoop]]
 ### [[Mouse]]
 ### [[Object Tools]]
-### [[Promise]]
+### [[CC.Promise]]
 ### [[Resources]]
 ### [[Type Checker]]
