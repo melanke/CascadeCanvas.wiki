@@ -13,6 +13,8 @@
 * el.hidden
 * el.zIndex
 * el.fixedOnScreen
+* Event "remove"
+* Event "removeClass.<classname>"
 * [[el.inherit( )]]
 * [[el.matches( )]]
 * [[el.merge( )]]
