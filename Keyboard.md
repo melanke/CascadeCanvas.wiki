@@ -1,5 +1,7 @@
 //TODO
 
+### Event "keydown"
+### Event "keyup"
 ### [[CC.isNoKeyPressed( )]]
 ### [[CC.isKeysPressed( )]]
 ### [[CC.isKeysPressedOnly( )]]
