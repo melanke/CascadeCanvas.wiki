@@ -1,5 +1,6 @@
 //TODO
 
+### Event "enterframe"
 ### [[CC.startLoop( )]]
 ### [[CC.stopLoop( )]]
 ### [[CC.play( )]]
