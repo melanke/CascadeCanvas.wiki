@@ -1,5 +1,6 @@
 //TODO how to develop classes, create elements and select them
-[[TOC]]
+
+[[_TOC_]]
 
 ### HTML5 Canvas
 CascadeCanvas works with HTML5 Canvas. The easiest way to use the canvas with CC is setting the id of the tag "CascadeCanvas"
