@@ -1,4 +1,3 @@
-//TODO how to develop classes, create elements and select them
 ## Setup
 
 ### HTML5 Canvas
