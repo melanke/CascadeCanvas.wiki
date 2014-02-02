@@ -25,3 +25,6 @@ require(["cc.js"], function(CC){
 ```
 bower install CascadeCanvas
 ```
+
+## [[Creating your first game]]
+The best way to learn is putting your hands-on, lets develop a simple game
