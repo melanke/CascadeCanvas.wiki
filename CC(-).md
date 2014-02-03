@@ -1,8 +1,8 @@
-## ElementList CC( String selector )
+### ElementList CC( String selector )
 With a string param that represents a selector, returns an [[Element List]].
 The selector may be "#TheElementId" or "ClassNames Separated BySpace".
 
-### By Classname
+#### By Classname
 ```javascript
 //populating some elements to select
 CC.new("Class1");
@@ -18,7 +18,7 @@ console.log(CC("Class1 Class2").length); //will prompt 1
 ```
 [try this code](http://jsfiddle.net/7M6hP/1/)
 
-### By Id
+#### By Id
 ```javascript
 //populating some elements to select
 CC.new("Class1");
