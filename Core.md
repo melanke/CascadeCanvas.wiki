@@ -18,7 +18,16 @@ CC.classes = {
 ```
 
 ### [[CC( )]]
+Select an Element List by id or class names
+
 ### [[CC.new( )]]
+Instantiate a new Element and put it in the stage
+
 ### [[CC.def( )]]
+Define a class
+
 ### [[CC.clear( )]]
+Removes all classes, elements and events, it clears everything
+
 ### [[CC.remove( )]]
+Remove a single Element
