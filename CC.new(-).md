@@ -14,6 +14,7 @@ console.log(elId1.id); //will prompt #Id1
 var elClass1 = CC.new("Class1");
 console.log(JSON.stringify(elClass1.classes)); 
 //will prompt {"Class1":{"constructors":[]}}
+//it inherits Class1 but Class1 does not have a constructor
 ```
 [try this code](http://jsfiddle.net/J8Ck9/)
 
