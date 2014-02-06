@@ -15,7 +15,7 @@ var elClass1 = CC.new("Class1");
 console.log(JSON.stringify(elClass1.classes)); 
 //will prompt {"Class1":{"constructors":[]}}
 ```
-[try this code]()
+[try this code](http://jsfiddle.net/J8Ck9/)
 
 #### Passing params to be set to Element's attributes
 ```javascript
