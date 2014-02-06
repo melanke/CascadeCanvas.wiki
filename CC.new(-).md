@@ -3,4 +3,19 @@ With a String param that represents the specification and an optional Object par
 The specification may contain "ClassNames SeparatadBySpace #AndAnIdName".
 The options are an object with information to pass to constructor, the [[Element]] constructor accept ```x, y, w, h, angle, anchor, flip, hidden, zIndex, fixedOnScreen``` attributes to be set to the element.
 
-//TODO
+```javascript
+var element = CC.new("#Id1 Class1", {
+    //passing some attributes to constructor
+    x: 30,
+    y: 40,
+    w: 10,
+    h: 5
+});
+
+console.log(element.y);//will prompt 40
+console.log(element.id);//will prompt #Id1
+console.log(JSON.stringify(element.classes)); 
+//will prompt {"Class1":{"constructors":[]}} 
+//it inherits Class1 but Class1 does not have a constructor
+```
+[try this code](http://jsfiddle.net/7WHYJ/)
