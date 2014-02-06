@@ -3,6 +3,21 @@ With a String param that represents the specification and an optional Object par
 The specification may contain "ClassNames SeparatadBySpace #AndAnIdName".
 The options are an object with information to pass to constructor, the [[Element]] constructor accept ```x, y, w, h, angle, anchor, flip, hidden, zIndex, fixedOnScreen``` attributes to be set to the element.
 
+#### Basic usage
+```javascript
+var element = CC.new();
+console.log(element.id); //will prompt undefined
+
+var elId1 = CC.new("#Id1");
+console.log(elId1.id); //will prompt #Id1
+
+var elClass1 = CC.new("Class1");
+console.log(JSON.stringify(elClass1.classes)); 
+//will prompt {"Class1":{"constructors":[]}}
+```
+[try this code]()
+
+#### Passing params to be set to Element's attributes
 ```javascript
 var element = CC.new("#Id1 Class1", {
     //passing some attributes to constructor
