@@ -14,9 +14,12 @@ console.log(elId1.id); //will prompt #Id1
 var elClass1 = CC.new("Class1");
 console.log(JSON.stringify(elClass1.classes)); 
 //will prompt {"Class1":{"constructors":[]}}
-//it inherits Class1 but Class1 does not have a constructor
+
+var elClass1AndClass2 = CC.new("Class1 Class2");
+console.log(JSON.stringify(elClass1AndClass2.classes)); 
+//will prompt {"Class1":{"constructors":[]}, "Class2":{"constructors":[]}}
 ```
-[try this code](http://jsfiddle.net/J8Ck9/)
+[try this code](http://jsfiddle.net/J8Ck9/1/)
 
 #### Passing params to be set to Element's attributes
 ```javascript
