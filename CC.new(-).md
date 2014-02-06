@@ -19,3 +19,22 @@ console.log(JSON.stringify(element.classes));
 //it inherits Class1 but Class1 does not have a constructor
 ```
 [try this code](http://jsfiddle.net/7WHYJ/)
+
+#### Passing custom params
+```javascript
+CC.def("Class1", function(opts) {
+   console.log(JSON.stringify(opts));
+    //will prompt all the options defined below
+});
+
+
+var element = CC.new("#Id1 Class1", {
+    //passing some attributes to constructor
+    x: 30,
+    y: 40,
+    w: 10,
+    h: 5,
+    otherParam: "can be used by the constructor of any class it inherits"
+});
+```
+[try this code](http://jsfiddle.net/kyf54/)
