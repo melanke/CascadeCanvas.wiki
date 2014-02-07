@@ -15,3 +15,7 @@ invokes all callbacks of the event
 ### [[CC.clearEvents( )]]
 
 removes all bindings of all events
+
+### [[Unbindable]]
+
+An object returned by the binder to unbind the new event
