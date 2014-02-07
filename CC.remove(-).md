@@ -1,6 +1,6 @@
 ### void CC.remove( Element el )
 
-Removes the element of param, but first triggers it's "remove" event.
+Removes the element of param, but first, triggers it's "remove" event.
 
 ```javascript
 CC.def("Class1", function(){
