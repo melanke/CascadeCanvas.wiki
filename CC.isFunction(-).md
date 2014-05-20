@@ -6,7 +6,7 @@ Returns an Boolean true if the subject is a function or false if it is not.
 ```javascript
 
 console.log(CC.isFunction(  function(){}  )); //true
-console.log(CC.isFunction(  new Function();  )); //true
+console.log(CC.isFunction(  new Function()  )); //true
 
 console.log(CC.isFunction(  null  )); //false
 console.log(CC.isFunction(  ""  )); //false
