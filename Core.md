@@ -18,7 +18,7 @@ CC.classes = {
             function(){}
         ]
     },
-    className1: {
+    className2: {
         constructors: [
             function(){}
         ]
