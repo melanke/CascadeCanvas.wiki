@@ -9,11 +9,20 @@ CascadeCanvas works with Multi-inheritance, that means you can have a single obj
 After instantiating an element you can select it by the id or the classes it inherits, and after selecting them you can perform many operations with this [[Element List]].
 
 ### CC.classes
-A map of the classes already defined (name, constructor)
+A map of the classes already defined (name, constructors)
 ```javascript
 CC.classes = {
-    className1: function(){},
-    className2: function(){},
+    className1: {
+        constructors: [
+            function(){}, 
+            function(){}
+        ]
+    },
+    className1: {
+        constructors: [
+            function(){}
+        ]
+    }
 }
 ```
 
