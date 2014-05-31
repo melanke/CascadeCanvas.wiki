@@ -2,7 +2,7 @@
 Merge the contents of all arguments together into the first argument and returns it.
 If you use jQuery you will notice it is similar to $.extend, except it always make a recursive merge.
 
-#### Returns the first param, and both will be merged to other params
+#### Returns the first param, and both will be merged into it.
 ```javascript
 var a = {};
 var b = {
