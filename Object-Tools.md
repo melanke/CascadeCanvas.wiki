@@ -2,7 +2,7 @@ There is some helpful tools to manipulate objects.
 
 ### [[CC.merge( )]]
 
-merge all attributes of the arguments recursively into the first argument and returns it.
+Merges many objects into a single one
 
 ### [[CC.sort( )]]
 
