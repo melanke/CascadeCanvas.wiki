@@ -14,12 +14,17 @@ setTimeout(function(){
 p.then(function(){
     //the promise is done
 });
-
+// but the more important, is that you can chain a promise into another,
+// when a promise is done execute another code that returns another promise and so goes on.
 ```
-//TODO conclude explanation
 
 ### [[promise.then( )]]
+Register a callback for the promise, can be used to chain promises too.
 ### [[promise.done( )]]
+Notify that the promise is completed
 ### [[CC.when( )]]
+An event listener that returns a promise
 ### [[CC.promiseJoin( )]]
+Joins promises into a single promise to be done when all is done.
 ### [[CC.promiseChain( )]]
+Chain methods that returns promises into a single promise, it is a shortcut for multiple 'then's
