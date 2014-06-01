@@ -1,5 +1,5 @@
 CascadeCanvas implements a simplified version of the Promise pattern to work with asynchronous tasks.
-Promises are tricky at first, hard to understand, but when you do it will help to organize those routines that you need a callback after another and your code became illegible.
+Promises are tricky at first, hard to understand, but when you do it will help to organize those routines that you need a callback after another.
 
 ```javascript
 //  Basically, you create a Promise
