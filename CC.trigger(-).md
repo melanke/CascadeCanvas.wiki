@@ -28,3 +28,14 @@ CC.bind("Eventname.namespace", function(){
 CC.trigger("Eventname.namespace");
 ```
 [Try this code](http://jsfiddle.net/MyD7k/1/)
+
+#### Passing parameters
+```javascript
+CC.bind("Eventname", function(param1, param2){
+    console.log("param1: "+param1);
+    console.log("param2: "+param2);
+});
+
+CC.trigger("Eventname", "abc", "123");
+```
+[Try this code](http://jsfiddle.net/sYY4R/)
