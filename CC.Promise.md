@@ -22,9 +22,9 @@ p.then(function(){
 Register a callback for the promise, can be used to chain promises too.
 ### [[promise.done( )]]
 Notify that the promise is completed
-### [[CC.when( )]]
-An event listener that returns a promise
 ### [[CC.promiseJoin( )]]
 Joins promises into a single promise to be done when all is done.
 ### [[CC.promiseChain( )]]
 Chain methods that returns promises into a single promise, it is a shortcut for multiple 'then's
+### [[CC.when( )]]
+An event listener that returns a promise
