@@ -1,7 +1,11 @@
 ### CC.Promise CC.promiseJoin(CC.Promise[] promises)
 Joins promises into a single promise to be done when all is done.
 
+
+
 ![](http://i.imgur.com/fqObg50.png)
+
+
 
 #### The tasks are working in parallel and when all are completed the result promise is done
 ```javascript
