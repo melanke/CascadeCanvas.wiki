@@ -87,6 +87,5 @@ CC.promiseJoin([
 });
 
 CC.trigger("EventName", new Date());
-``
-`
+```
 [Try this code](http://jsfiddle.net/JrbTV/)
