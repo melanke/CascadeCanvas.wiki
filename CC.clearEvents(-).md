@@ -1,7 +1,7 @@
 ### void CC.clearEvents( )
 Unbind all events.
 
-### Unbind all kind of events
+#### Unbind all kind of events
 ```javascript
 CC.bind("Eventname.namespace", function(){
     console.log("Ev1");
