@@ -25,6 +25,7 @@ CC.bind("keyup", function(event) {
 [Try this code](http://jsfiddle.net/YBvSp/)
 
 ### [[Keynames]]
+The name of the keys
 
 ### [[CC.isNoKeyPressed( )]]
 Verify if there is no key pressed at all
