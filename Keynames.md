@@ -1,6 +1,6 @@
 Here is the list of keys so you can capture the event keycode with the respective keynames.
 
-```
+```javascript
 8 -  "BACKSPACE"
 
 13 - "ENTER"
