@@ -1,5 +1,5 @@
 ### Unbindable CC.onKeysSequence( String[] keynames, int maxDelayBetweenKeys, Function action )
-When the user press one key after another before the timeout calls the action. It returns a [[Unbindable]] to let you remove this listener.
+When the user press one key after another before the timeout calls the action. Use the [[keynames]] to specify which keys do you want for the sequence and the max delay between the keys. It returns a [[Unbindable]] to let you remove this listener.
 
 #### Shoryuken!
 ```javascript
