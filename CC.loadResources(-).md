@@ -1,1 +1,1 @@
-//TODO
+### CC.Promise CC.loadResources( String[] imgUrls )
