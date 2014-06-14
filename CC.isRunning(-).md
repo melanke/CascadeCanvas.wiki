@@ -25,4 +25,4 @@ CC.startLoop();
 
 console.log(CC.isRunning()); //true
 ```
-[Tru this code](http://jsfiddle.net/6DAtN/)
+[Try this code](http://jsfiddle.net/6DAtN/)
