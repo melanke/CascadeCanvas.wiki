@@ -12,12 +12,16 @@ CC.bind("click", function(){
     }
 });
 
+//AN SIMPLE GAME SAMPLE:
+
+//defining the class 'Ball'
 CC.def("Ball", function(opt) {
 
     var el = this;
     var acc = opt.initialAcceleration;
     var accIncrement = 0.7
     
+    //change the acceleration and y position at each loop
     CC.bind("enterframe", function(){
         
         if (el.y < opt.centerY) {
@@ -30,6 +34,7 @@ CC.def("Ball", function(opt) {
         
     });
     
+    //the way it is drawn
     this.layers = {
         base: { 
             shape: "circle", 
@@ -39,6 +44,7 @@ CC.def("Ball", function(opt) {
     
 });
 
+//instantiating a new blue ball
 CC.new("Ball", {
     x: 10,
     y: 60,
@@ -49,6 +55,7 @@ CC.new("Ball", {
     color: "blue"
 });
 
+//instantiating a new green ball
 CC.new("Ball", {
     x: 20,
     y: 40,
@@ -59,6 +66,7 @@ CC.new("Ball", {
     color: "green"
 });
 
+//start the gameloop
 CC.startLoop();
 ```
 [Try this code](http://jsfiddle.net/a6nT2/)
