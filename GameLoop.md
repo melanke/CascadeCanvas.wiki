@@ -15,16 +15,10 @@ CC.startLoop();
 [Try this code](http://jsfiddle.net/7RSp8/)
 
 ### [[CC.startLoop( )]]
-Starts the loop routine. Used to start the game/application after the initialization.
+Starts the loop routine. Used to start the game/application after the initialization or resume when it is stopped.
 
 ### [[CC.stopLoop( )]]
-Stops the loop routine. Used to end or break dramatically the game/application.
-
-### [[CC.play( )]]
-Unpause the loop if it is started but was paused. Used to resume the game/application.
-
-### [[CC.pause( )]]
-Pause the loop, it still exist but "enterframe" and "draw" is now disabled. Used to pause temporally the game/application.
+Stops the loop routine. Used to end or pause the game/application.
 
 ### [[CC.isRunning( )]]
-Check if the loop is enabled (not paused)
+Check if the loop is already started and has not been stopped.
