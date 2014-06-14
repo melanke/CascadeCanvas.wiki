@@ -1,5 +1,5 @@
 ### void CC.startLoop( )
-Starts the loop routine. Used to start the game/application after the initialization or resume when it is stopped. Only the events based on 'enterframe' will start, the other events was already working.
+Stops the loop routine. Used to end or pause the game/application. Only the events based on 'enterframe' will stop, the other events will still work.
 
 #### Using start and stop in a game
 ```javascript
