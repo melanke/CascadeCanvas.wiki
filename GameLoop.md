@@ -1,4 +1,4 @@
-The game/application runs in a loop and allows the game to run smoothly regardless of a user's input or lack thereof. Every iteration of the loop triggers the "enterframe" event, and a lot of CC components use this to update itself, for instance the [[Drawer]] will draw the game at each iteration of the loop.
+The game/application runs in a loop and allows it to run smoothly regardless of a user's input or lack thereof. Every iteration of the loop triggers the "enterframe" event, and a lot of CC components use this to update itself, for instance the [[Drawer]] will draw the game at each iteration of the loop.
 
 ### Event "enterframe"
 An event that is triggered at each loop iteration.
