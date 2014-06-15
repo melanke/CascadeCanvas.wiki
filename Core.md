@@ -1,6 +1,6 @@
 This page describes the main structure of CascadeCanvas: Classes, Elements and Element Lists.
 
-An [[Element]] is an object of your game model, your main character, an enemy, the background, everything inherits from Element even if you don't write any class. Element have many methods to manipulate itself. When you instantiate an Element it is registered in a map of elements used by CC to manage the stage.
+An [[Element]] is an object of your game/application model, your main character, an enemy, the background, everything inherits from Element even if you don't write any class. Element have many methods to manipulate itself. When you instantiate an Element it is registered in a map of elements used by CC to manage the stage.
 
 If you don't know Object Oriented Programming yet, when you need to describe a behavior that will be reused, you can describe it in a class and instantiate many objects of this class and have its behavior. When we say a class inherits from another we mean a class is based on another like the code of the super class is defined in the subclass.
 
