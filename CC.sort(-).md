@@ -1,7 +1,7 @@
-### Object[] CC.sort( Object[] arrayToBeSorted, String attributeName [, boolean descending] )
-Sorts the objects of an array by an attribute of the objects.
+### Object[] CC.sort( Object[] arrayToBeSorted, String[] propertyAndOrder1 [, String[] propertyAndOrderN ] )
+Sorts the objects of an array by an attribute of the objects and the order to be sorted.
 
-####Sorting by number
+####Sorting by number Ascending
 ```javascript
 var entry = [{
     b: 8
@@ -22,7 +22,7 @@ var entry = [{
     b: 1
 }];
 
-var result = CC.sort(entry, "a");
+var result = CC.sort(entry, ["a", "ASC"]);
 var expected = [{
     a: -2,
     b: 9
@@ -46,7 +46,7 @@ var expected = [{
 console.log(result);
 console.log(expected);
 ```
-[Try this code](http://jsfiddle.net/zgLuQ/)
+[Try this code](http://jsfiddle.net/zgLuQ/1/)
 
 ####Descending
 ```javascript
@@ -70,7 +70,7 @@ var entry = [{
     b: 1
 }];
 
-var result = CC.sort(entry, "a", true);
+var result = CC.sort(entry, ["a","DESC"]);
 var expected = [{
     a: 9,
     b: 2
@@ -95,7 +95,7 @@ var expected = [{
 console.log(result);
 console.log(expected);
 ```
-[Try this code](http://jsfiddle.net/Z9yqn/)
+[Try this code](http://jsfiddle.net/Z9yqn/1/)
 
 ####Sorts by string
 ```javascript
@@ -119,7 +119,7 @@ var entry = [{
     b: 1
 }];
 
-var result = CC.sort(entry, "a");
+var result = CC.sort(entry, ["a" "ASC"]);
 var expected = [{
     a: "abacaxi",
     b: 9
@@ -144,7 +144,7 @@ var expected = [{
 console.log(result);
 console.log(expected);
 ```
-[Try this code](http://jsfiddle.net/R4uhN/)
+[Try this code](http://jsfiddle.net/R4uhN/1/)
 
 ####Sorts by date
 ```javascript
@@ -168,7 +168,7 @@ var entry = [{
     b: 1
 }];
 
-var result = CC.sort(entry, "a");
+var result = CC.sort(entry, ["a", "ASC"]);
 var expected = [{
     a: new Date(2008, 11, 30),
     b: 9
@@ -193,7 +193,54 @@ var expected = [{
 console.log(result);
 console.log(expected);
 ```
-[Try this code](http://jsfiddle.net/9GjUd/)
+[Try this code](http://jsfiddle.net/9GjUd/1/)
+
+#### Sorting by function result
+```javascript
+var entry = [{
+    b: 8
+},{
+    a: function(){ return 3; },
+    b: 9
+},{
+    a: function(){ return 7; },
+    b: 3
+},{
+    a: function(){ return 9; },
+    b: 2
+},{
+    a: function(){ return -2; },
+    b: 9
+},{
+    a: function(){ return 3; },
+    b: 1
+}];
+
+var result = CC.sort(entry, ["a", "ASC"]);
+var expected = [{
+    a: function(){ return -2; },
+    b: 9
+},{
+    b: 8 //if it doesn't have the attribute, we consider it 0 (zero)
+},{
+    a: function(){ return 3; },
+    b: 9
+},{
+    a: function(){ return 3; },
+    b: 1
+},{
+    a: function(){ return 7; },
+    b: 3
+},{
+    a: function(){ return 9; },
+    b: 2
+}];
+
+//the result is right
+console.log(result);
+console.log(expected);
+```
+[Try this code](http://jsfiddle.net/zgLuQ/2/)
 
 ### Object[] CC.sort( Object objectToBeSorted, String attributeName )
 Sorts the attributes of objectToBeSorted by an attribute inside of it's attributes and returns an array as result. It is hard to explain with words, check the examples.
@@ -233,7 +280,7 @@ var entry = {
     }
 };
 
-var result = CC.sort(entry, "a");
+var result = CC.sort(entry, ["a", "ASC"]);
 var expected = [{
     a: 3,
     b: 9
@@ -258,4 +305,57 @@ var expected = [{
 console.log(result);
 console.log(expected);
 ```
-[Try this code](http://jsfiddle.net/53pFZ/)
+[Try this code](http://jsfiddle.net/53pFZ/1/)
+
+#### Sorting with multiple properties
+```javascript
+var entry = [{
+    b: 8
+},{
+    a: 3,
+    b: 7
+},{
+    a: 3,
+    b: 9
+},{
+    a: 7,
+    b: 3
+},{
+    a: 9,
+    b: 2
+},{
+    a: -2,
+    b: 9
+},{
+    a: 3,
+    b: 1
+}];
+
+var result = CC.sort(entry, ["a", "ASC"], ["b", "DESC"]);
+var expected = [{
+    a: -2,
+    b: 9
+},{
+    b: 8
+},{
+    a: 3,
+    b: 9
+},{
+    a: 3,
+    b: 7
+},{
+    a: 3,
+    b: 1
+},{
+    a: 7,
+    b: 3
+},{
+    a: 9,
+    b: 2
+}];
+
+//the result is right
+console.log(result);
+console.log(expected);
+```
+[Try this code](http://jsfiddle.net/4hAq5/)
