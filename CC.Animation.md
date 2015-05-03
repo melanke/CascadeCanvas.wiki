@@ -1,4 +1,4 @@
-Every Animation is a CC.Animation object, this way you can declare a looper function to iterate every "enterframe" event and use this animation with any speed and easing you want. There is two ways to create an animation looper:
+Every [[Animation]] is a CC.Animation object, this way you can declare a looper function to iterate every "enterframe" event and use this animation with any speed and easing you want. There is two ways to create an animation looper:
 
 ### Fixed Length Looper
 ```javascript
