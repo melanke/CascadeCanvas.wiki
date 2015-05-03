@@ -64,5 +64,5 @@ If the animation is paused it resume it, if the animation is playing it pauses i
 ### [[animation.start]]
 Starts the animation from the beginning
 
-### [[animation.loop()]]
+### [[animation.loop]]
 Makes the animation start from beginning and loop itself forever until pause or done is called
