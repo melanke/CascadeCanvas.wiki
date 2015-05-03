@@ -2,6 +2,7 @@
 
 ### [[First Steps]]
 ### [[Ajax]]
+### [[Animation]]
 ### [[Core]]
 ### [[Drawer]]
 ### [[Element]]
