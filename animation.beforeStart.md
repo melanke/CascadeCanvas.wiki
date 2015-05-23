@@ -11,7 +11,8 @@ var animation = new CC.Animation(function(){
 }, 80);
 
 animation.beforeStart(function(){
-   x = 0; 
+   x = 0; //every time the animation starts again this function will be called
+//x will be from 0 to 80 repeatedly, without it, the animation will start from 0 to infinity
 });
 
 CC.startLoop();
