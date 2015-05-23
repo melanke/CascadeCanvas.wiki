@@ -16,6 +16,7 @@ animation.beforeStart(function(){
 CC.startLoop();
 
 setInterval(function(){
+    //starts the animation for the first time or
     //every second we restart the animation
     animation.start();
 }, 1000);
