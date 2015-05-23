@@ -40,6 +40,9 @@ animation.start();
 ```
 [Try this code](http://jsfiddle.net/kfwso10u/)
 
+### animation.isPlaying
+A boolean, true if the animation is playing, false if it is paused or never started
+
 ### [[animation.then]]
 Register callbacks, functions to be called when the animation completes
 
