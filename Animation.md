@@ -8,3 +8,6 @@ let you create an animation that runs a sequence of animations, including delay
 
 ### [[CC.layerAnimation]]
 let you transform one layer to another making use of tween technic
+
+### [[CC.easing]]
+Easing functions specify the speed at which an animation progresses at different points within the animation
