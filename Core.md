@@ -43,3 +43,6 @@ Remove a single Element
 
 ### [[CC.areaSearch( )]]
 Search for elements inside de area specified
+
+### [[CC.level( )]]
+Instantiate a lot of elements at once
