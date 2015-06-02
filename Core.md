@@ -27,7 +27,7 @@ CC.classes = {
 ```
 
 ### [[CC( )]]
-Select an Element List by id or class names
+Select an Element List by #id, class names or * for all
 
 ### [[CC.new( )]]
 Instantiate a new Element and put it in the stage
