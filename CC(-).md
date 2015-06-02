@@ -1,6 +1,7 @@
 ### ElementList CC( String selector )
-With a string param that represents a selector, returns an [[Element List]].
-The selector may be "#TheElementId" or "ClassNames Separated BySpace".
+returns an [[Element List]] of elements that match the string passed as argument
+use selector '*' to select all, '#elementId' to select the element by id 'elementId', 
+'Class1 Class2' to select elements that contain both classes 'Class1' and 'Class2'
 
 #### By Classname
 ```javascript
