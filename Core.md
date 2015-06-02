@@ -40,3 +40,6 @@ Removes all classes, elements and events, it clears everything
 
 ### [[CC.remove( )]]
 Remove a single Element
+
+### [[CC.areaSearch( )]]
+Search for elements inside de area specified
