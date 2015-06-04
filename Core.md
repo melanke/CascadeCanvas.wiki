@@ -1,4 +1,4 @@
-This page describes the main structure of CascadeCanvas: Classes, Elements and Element Lists.
+This page describes the main structure of CascadeCanvas: Classes, Elements and Element Lists, how to create them and how to find them.
 
 An [[Element]] is an object of your game/application model, your main character, an enemy, the background, everything inherits from Element even if you don't write any class. Element have many methods to manipulate itself. When you instantiate an Element it is registered in a map of elements used by CC to manage the stage.
 
