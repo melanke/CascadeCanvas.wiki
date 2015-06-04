@@ -25,7 +25,7 @@ If you want to configure the screen you can use the properties defined above, on
 The step is a counter of drawings, each time CC draws the elements the step will increase by 1. It is used to help with animations.
 ### CC.tiles
 
-This is where you should define the tiles of the game to use as pieces of the layer
+This is where you should define the tiles of the game to use as pieces of the layer, You can check "[[Defining Element's layers]]" section to know how to use the tiles and [[CC.loadResources( )]] to know how to load images before declaring them on the tile
 ```javascript
 CC.tiles = {
     "name of the tile": {
