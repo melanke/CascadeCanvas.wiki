@@ -22,7 +22,7 @@ If you want to configure the screen you can use the properties defined above, on
 
 ### CC.step
 
-The step is a counter of drawings, each time CC draw the elements the step will increase by 1. It is used to help with animations.
+The step is a counter of drawings, each time CC draws the elements the step will increase by 1. It is used to help with animations.
 ### CC.tiles
 
 This is where you should define the tiles of the game to use as pieces of the layer
