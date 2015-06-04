@@ -43,7 +43,7 @@ Draws everything, called at each gameloop, only useful if the gameloop is stoppe
 
 ### [[CC.loadScreens( )]]
 
-Configures the screens, it is called at the [[CC.startLoop( )]], only useful if you configured the screens after the game looping.
+Configures the screens, it is called at the [[CC.startLoop( )]], only useful if you configured the screens after the game loop or if you don't want a game loop.
 
 ### [[Defining Element's layers]]
 
