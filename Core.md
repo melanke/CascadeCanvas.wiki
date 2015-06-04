@@ -30,8 +30,7 @@ Search for elements inside de area specified
 Instantiate a lot of elements at once
 
 ### CC.classes
-A map of the classes already defined (name, constructors)
-It follows this structure:
+A map of the classes already defined (name, constructors). It follows this structure:
 ```javascript
 {
     className1: {
