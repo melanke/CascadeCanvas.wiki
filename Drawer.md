@@ -18,7 +18,7 @@ CC.screens = [{
 ```
 To apply this changes you need to call [[CC.startLoop( )]] or [[CC.loadScreens( )]].
 
-If you want to configure the screen you can use the properties defined above, only the htmlId is mandatory.
+If you want to configure the screen you can use the properties defined above, only the htmlId is mandatory, which is the id of the canvas DOM element you want to render.
 
 ### CC.step
 
