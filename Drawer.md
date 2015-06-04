@@ -15,9 +15,8 @@ CC.screens = [{
     h: canvas.offsetHeight,
     setCenter: setCenter
 }];
-
-//To apply this changes you need to call [[CC.startLoop( )]] or [[CC.loadScreens( )]]
 ```
+To apply this changes you need to call [[CC.startLoop( )]] or [[CC.loadScreens( )]]
 If you want to configure the screen you can use the properties defined above, only the htmlId is mandatory.
 
 ### CC.step
