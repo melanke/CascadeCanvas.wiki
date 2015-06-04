@@ -81,8 +81,8 @@ CC.startLoop();
 ```
 [Try this code](http://jsfiddle.net/9wq4vhnr/)
 
-### void CC.level( String[][] tiles )
-
+### void CC.level( String[][] tiles, int startX, int startY, int tileW, int tileH )
+Instantiate a lot of elements in tile-based pattern
 ```javascript
 CC.def("GF", function(){
     if (!this.layers.base)
