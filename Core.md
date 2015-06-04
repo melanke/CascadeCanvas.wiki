@@ -8,24 +8,6 @@ CascadeCanvas works with Multi-inheritance, that means you can have a single obj
 
 After instantiating an element you can select it by the id or the classes it inherits, and after selecting them you can perform many operations with this [[Element List]].
 
-### CC.classes
-A map of the classes already defined (name, constructors)
-```javascript
-CC.classes = {
-    className1: {
-        constructors: [
-            function(){}, 
-            function(){}
-        ]
-    },
-    className2: {
-        constructors: [
-            function(){}
-        ]
-    }
-}
-```
-
 ### [[CC( )]]
 Select an Element List by #id, class names or * for all
 
@@ -46,3 +28,35 @@ Search for elements inside de area specified
 
 ### [[CC.level( )]]
 Instantiate a lot of elements at once
+
+### CC.classes
+A map of the classes already defined (name, constructors)
+It follows this structure:
+```json
+{
+    className1: {
+        constructors: [
+            function(){}, 
+            function(){}
+        ]
+    },
+    className2: {
+        constructors: [
+            function(){}
+        ]
+    }
+}
+```
+You should not change it, but you may look at it:
+```javascript
+CC.def("Dog", function(opt) {
+    this.name = opt.name;
+});
+
+console.log("Dog? " + (CC.classes.Dog != null)); 
+//yes, we have a Dog class
+
+console.log("Cat? " + (CC.classes.Cat != null)); 
+//nope
+```
+[Try this code](http://jsfiddle.net/7h6o3z7p/)
