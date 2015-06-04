@@ -82,3 +82,50 @@ CC.startLoop();
 [Try this code](http://jsfiddle.net/9wq4vhnr/)
 
 ### void CC.level( String[][] tiles )
+
+```javascript
+CC.def("GF", function(){
+    if (!this.layers.base)
+    {
+        this.layers.base = {};
+    }
+    
+    this.layers.base.fill = { color: "gold" };
+});
+
+CC.def("OF", function(){
+    if (!this.layers.base)
+    {
+        this.layers.base = {};
+    }
+    
+    this.layers.base.fill = { color: "orange" };
+});
+
+CC.def("RS", function(opt){
+    if (!this.layers.base)
+    {
+        this.layers.base = {};
+    }
+    
+    this.layers.base.stroke = { color: "red" };
+});
+
+CC.def("GS", function(opt){
+    if (!this.layers.base)
+    {
+        this.layers.base = {};
+    }
+    
+    this.layers.base.stroke = { color: "green" };
+});
+
+CC.level([
+    ["GF",    "OF",    "GF RS"],
+    ["OF",    "GF GS", "GS"],
+    ["",      "RS OF", "RS"]
+], 8, 8, 16, 16);
+
+CC.startLoop();
+```
+[Try this code](http://jsfiddle.net/r207pu79/)
