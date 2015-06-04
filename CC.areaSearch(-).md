@@ -72,3 +72,49 @@ var list = CC.areaSearch({
 list.inherit("Red");
 ```
 [Try this code](http://jsfiddle.net/0eo4rvvf/)
+
+### Getting all elements fixed on a specific screen
+```javascript
+CC.def("Gold", function(){
+    this.layers.base = { fill: { color: "gold" } };
+});
+
+CC.def("Red", function(){
+    this.layers.base = { fill: { color: "red" } };
+});
+
+CC.new("Gold", {
+    x: 5,
+    y: 5,
+    w: 5,
+    h: 5, 
+//this element will follow be fixed on screen named "CascadeCanvas"
+    fixedOnScreen: "CascadeCanvas"
+});
+
+//this one is far from x:0
+CC.new("Gold", {
+    x: 2015,
+    y: 5,
+    w: 5,
+    h: 5
+});
+
+CC.startLoop();
+
+//we move the screen far from x:0 to find our second element
+CC.screens[0].x = 2000;
+
+//this search will not get the second element because it is far
+var list = CC.areaSearch({
+    x: 12,
+    y: 12,
+    w: 50,
+    h: 50, 
+//but it will get all elements fixed on "CascadeCanvas" screen
+    includeFixedOnScreen: "CascadeCanvas"
+});
+
+list.inherit("Red");
+```
+[Try this code](http://jsfiddle.net/fhj7xx0e/)
