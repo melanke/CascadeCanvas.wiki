@@ -45,6 +45,10 @@ Draws everything, called at each gameloop, only useful if the gameloop is stoppe
 
 Configures the screens, it is called at the [[CC.startLoop( )]], only useful if you configured the screens after the game loop or if you don't want a game loop.
 
+### [[CC.transformLayer( )]]
+
+Makes a transition between 2 layers, making a halfway based on the percentage
+
 ### [[Defining Element's layers]]
 
 Learn how to define how your elements will be drawn
