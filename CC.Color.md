@@ -52,3 +52,29 @@ sample.layers.base = {
 CC.startLoop();
 ```
 [Try this code](http://jsfiddle.net/d9L4o7g7/)
+
+You can also mix with an extra param telling the percentage of the second color
+
+```javascript
+CC.def("ColorSample", function(opt) {
+    this.y = 10;
+    this.w = 10;
+    this.h = 10;
+    this.layers.base = {
+        fill: { color: opt.color.str }  
+    };
+});
+
+var yellow = new CC.Color("yellow");
+var red = new CC.Color("red");
+
+for (var i = 1; i < 10; i++) {
+    CC.new("ColorSample", { 
+        color: yellow.mixWith(red, i*10), //mixing with 10%, 20%, 30% ... of red
+        x: i*10
+    });
+}
+
+CC.startLoop();
+```
+[Try this code](http://jsfiddle.net/yL120udw/)
