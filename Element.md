@@ -64,7 +64,7 @@ If the element is hidden and will not be drawn
 The Z position of the element, in what order it will be drawn, a element with less zIndex will be drawn in front of the other.
 
 ### el.fixedOnScreen
-A boolean that if false the position of the element is based on [[CC.screens]] position, and will be drawn naturally and be hidden if the screen is far from it. If true the elements position is based on position 0x0 and will be always fixed
+A boolean that if false the position of the element is based on [CC.screens](Drawer#wiki-ccscreens) position, and will be drawn naturally and be hidden if the screen is far from it. If true the elements position is based on position 0x0 and will be always fixed
 
 ### Event "remove"
 An event triggered when the element is removed, a good chance to clear the memory used by the class
