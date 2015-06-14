@@ -2,7 +2,7 @@
 * [[Creating your first game]]
 * [[Ajax]]
 * [[Animation]]
-* [[Color]]
+* [[CC.Color]]
 * [[Core]]
 * [[Drawer]]
 * [[Element]]
