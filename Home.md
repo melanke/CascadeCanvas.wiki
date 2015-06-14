@@ -3,7 +3,7 @@
 ### [[First Steps]]
 ### [[Ajax]]
 ### [[Animation]]
-### [[Color]]
+### [[CC.Color]]
 ### [[Core]]
 ### [[Drawer]]
 ### [[Element]]
