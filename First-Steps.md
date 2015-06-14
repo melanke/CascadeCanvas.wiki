@@ -5,7 +5,7 @@ CascadeCanvas works with HTML5 Canvas. The easiest way to use the canvas with CC
 ```html
 <canvas id="CascadeCanvas" width="800" height="600"></canvas>
 ```
-If you want to use another id, multiple canvas, already have a canvas context, read [CC.screens](Drawer#wiki-ccscreens) for more options
+If you want to use another id, multiple canvas, or if you already have a canvas context, you should read [CC.screens](Drawer#wiki-ccscreens) for more options
 
 ### Script tag
 Add the script tag in your html
