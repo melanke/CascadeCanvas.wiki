@@ -12,7 +12,7 @@ Add the script tag in your html
 ```html
 <script src="cc.js" type="text/javascript"></script>
 ```
-If you haven't [download](https://rawgithub.com/CascadeCanvas/CascadeCanvas/master/cc.min.js) yet
+Make a [download](https://rawgithub.com/CascadeCanvas/CascadeCanvas/master/cc.min.js) if you haven't yet
 
 ### Using with Require.js
 ```javascript
