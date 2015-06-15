@@ -7,6 +7,7 @@ Makes a transition between 2 layers, making a halfway based on the percentage. T
     destination: {} //the second layer of the mix
 }
 ```
+I this example we use 50%, try to change this value
 ```javascript
 var el = CC.new("", {
     x: 10,
