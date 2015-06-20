@@ -1,9 +1,7 @@
 ### Shape: Default (rect)
 [Try this code](http://jsfiddle.net/rwp9awo1/)
 
-<table>
-<tr>
-<td><pre lang="javascript">
+<table><tr><td><pre lang="javascript">
 var el = CC.new("", {
     x: 50,
     y: 50,
@@ -18,19 +16,14 @@ el.layers = {
 };
 
 CC.startLoop();
-</pre></td>
-<td>
+</pre></td><td>
 <img src="http://i.imgur.com/w4MQ2Ih.png"/>
-</td>
-</tr>
-</table>
+</td></tr></table>
 
 ### Shape: rect
 [Try this code](http://jsfiddle.net/rwp9awo1/1/)
 
-<table>
-<tr>
-<td><pre lang="javascript">
+<table><tr><td><pre lang="javascript">
 var el = CC.new("", {
     x: 50,
     y: 50,
@@ -46,12 +39,9 @@ el.layers = {
 };
 
 CC.startLoop();
-</pre></td>
-<td>
+</pre></td><td>
 <img src="http://i.imgur.com/FYoNZgi.png"/>  
-</td>
-</tr>
-</table>
+</td></tr></table>
 
 
 ### Shape: circle
@@ -60,9 +50,7 @@ If you want to make a **ellipse** you should use [scale](#Scale)
 
 [Try this code](http://jsfiddle.net/rwp9awo1/2/)
 
-<table>
-<tr>
-<td><pre lang="javascript">
+<table><tr><td><pre lang="javascript">
 var el = CC.new("", {
     x: 50,
     y: 50,
@@ -78,12 +66,9 @@ el.layers = {
 };
 
 CC.startLoop();
-</pre></td>
-<td>
+</pre></td><td>
 <img src="http://i.imgur.com/k2AtjLI.png"/>  
-</td>
-</tr>
-</table>
+</td></tr></table>
 
 
 ### Shape: text
@@ -92,9 +77,7 @@ You can also specify the [font](#Font) to change the size and style
 
 [Try this code](http://jsfiddle.net/rwp9awo1/3/)
 
-<table>
-<tr>
-<td><pre lang="javascript">
+<table><tr><td><pre lang="javascript">
 var el = CC.new("", {
     x: 50,
     y: 50,
@@ -111,12 +94,9 @@ el.layers = {
 };
 
 CC.startLoop();
-</pre></td>
-<td>
+</pre></td><td>
 <img src="http://i.imgur.com/aKgT63c.png"/>  
-</td>
-</tr>
-</table>
+</td></tr></table>
 
 
 ### Shape: number\[ \]\[ \] (polygon)
@@ -125,9 +105,7 @@ Provide a number matrix to make a polygon, the points coordinates will be relati
 
 [Try this code](http://jsfiddle.net/rwp9awo1/4/)
 
-<table>
-<tr>
-<td><pre lang="javascript">
+<table><tr><td><pre lang="javascript">
 var el = CC.new("", {
     x: 50,
     y: 50
@@ -144,9 +122,6 @@ el.layers = {
 };
 
 CC.startLoop();
-</pre></td>
-<td>
+</pre></td><td>
 <img src="http://i.imgur.com/jjyxvSV.png"/>  
-</td>
-</tr>
-</table>
+</td></tr></table>
