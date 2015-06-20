@@ -46,7 +46,7 @@ CC.startLoop();
 
 ### Shape: circle
 Circles are always circles, not ellipses, doesn't matter the height, it's the width that tells the diameter.
-If you want to make a **ellipse** you should use [scale](#Scale)
+If you want to make a **ellipse** you should use [scale]
 
 [Try this code](http://jsfiddle.net/rwp9awo1/2/)
 
