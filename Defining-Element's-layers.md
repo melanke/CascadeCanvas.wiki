@@ -1,4 +1,7 @@
 ### Shape: Default (rect)
+
+If we don't specify the shape it will be rect anyway
+
 [Try this code](http://jsfiddle.net/rwp9awo1/)
 
 <table><tr><td><pre lang="javascript">
@@ -184,6 +187,8 @@ CC.startLoop();
 
 
 ### Fill LinearGradient
+
+In this example we have not specified the start and end position of the gradient, by default it will be [0,0] and [100,0]
 
 [Try this code](http://jsfiddle.net/rwp9awo1/6/)
 
