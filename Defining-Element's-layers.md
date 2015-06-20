@@ -135,6 +135,8 @@ CC.startLoop();
 
 ### Fill Color
 
+In this example we create multiple layers with the fill color specified differently from each other, notice the 'sea' layer is semitransparent, only the fill will be semitransparent, but you can set the entire layer semitransparent with [alpha](#Alpha).
+
 [Try this code](http://jsfiddle.net/rwp9awo1/5/)
 
 <table><tr><td><pre lang="javascript">
