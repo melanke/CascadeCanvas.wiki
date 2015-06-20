@@ -180,3 +180,33 @@ CC.startLoop();
 </pre></td><td>
 <img src="http://i.imgur.com/KqN1AUv.png"/>  
 </td></tr></table>
+
+
+
+### Fill LinearGradient
+
+[Try this code](http://jsfiddle.net/rwp9awo1/6/)
+
+<table><tr><td><pre lang="javascript">
+var el = CC.new("", {
+    x: 50,
+    y: 50,
+    w: 100,
+    h: 100
+});
+
+el.layers = {
+    base: {
+        fill: { 
+            linearGradient: {
+                0: "red",
+                1: "yellow"
+            }
+        }
+    }
+};
+
+CC.startLoop();
+</pre></td><td>
+<img src="http://i.imgur.com/bzheGYw.png"/>  
+</td></tr></table>
