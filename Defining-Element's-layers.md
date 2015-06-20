@@ -215,3 +215,58 @@ CC.startLoop();
 </pre></td><td>
 <img src="http://i.imgur.com/bzheGYw.png"/>  
 </td></tr></table>
+
+#### Mode detailed example
+
+In this example we create 2 layers with the start and end, this attributes should be a number array of x and y position from `0` to `100`, where 100 is the full size of the layer
+
+[Try this code](http://jsfiddle.net/rwp9awo1/7/)
+
+<table><tr><td><pre lang="javascript">
+var el = CC.new("", {
+    x: 50,
+    y: 50,
+    w: 100,
+    h: 100
+});
+
+el.layers = {
+    //vertical gradient with 
+    //only the end param because
+    //start is [0,0]
+    leftone: {
+        fill: { 
+            linearGradient: {
+                end: [0,100],
+                0: "red",
+                1: "yellow"
+            }
+        },
+        w: 50
+    },
+    
+    //diagonal gradient with a
+    //black color in the middle
+    //you can specify multiple colors
+    //using decimal numbers.
+    //0 is always the first point
+    //1 is always the last point
+    rightone: {
+        fill: { 
+            linearGradient: {
+                start: [100,0],
+                end: [0,100],
+                0: "blue",
+                "0.5": "black",
+                1: "red"
+            }
+        },
+        w: 50,
+        offsetX: 50
+    }
+};
+
+CC.startLoop();
+</pre></td><td>
+<img src="http://i.imgur.com/x1aWNP2.png"/>  
+</td></tr></table>
