@@ -46,7 +46,7 @@ CC.startLoop();
 
 ### Shape: circle
 Circles are always circles, not ellipses, doesn't matter the height, it's the width that tells the diameter.
-If you want to make a **ellipse** you should use [scale]
+If you want to make a **ellipse** you should use [scale](#scale)
 
 [Try this code](http://jsfiddle.net/rwp9awo1/2/)
 
@@ -73,7 +73,7 @@ CC.startLoop();
 
 ### Shape: text
 
-You can also specify the [font](#Font) to change the size and style
+You can also specify the [font](#font) to change the size and style
 
 [Try this code](http://jsfiddle.net/rwp9awo1/3/)
 
@@ -135,7 +135,7 @@ CC.startLoop();
 
 ### Fill Color
 
-In this example we create multiple layers with the fill color specified differently from each other, notice the 'sea' layer is semitransparent, only the fill will be semitransparent, but you can set the entire layer semitransparent with [alpha](#Alpha).
+In this example we create multiple layers with the fill color specified differently from each other, notice the 'sea' layer is semitransparent, only the fill will be semitransparent, but you can set the entire layer semitransparent with [alpha](#alpha).
 
 [Try this code](http://jsfiddle.net/rwp9awo1/5/)
 
