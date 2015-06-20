@@ -188,7 +188,7 @@ CC.startLoop();
 
 ### Fill LinearGradient
 
-In this example we have not specified the start and end position of the gradient, by default it will be [0,0] and [100,0]
+In this example we have not specified the start and end position of the gradient, by default it will be [0,0] and [100,0]. You should provide colors to the color stops (`0`, `1` in this example), the colors can be specified as explained in [Fill Color](#fill-color).
 
 [Try this code](http://jsfiddle.net/rwp9awo1/6/)
 
