@@ -130,3 +130,51 @@ CC.startLoop();
 </pre></td><td>
 <img src="http://i.imgur.com/jjyxvSV.png"/>  
 </td></tr></table>
+
+
+
+### Fill Color
+
+[Try this code](http://jsfiddle.net/rwp9awo1/5/)
+
+<table><tr><td><pre lang="javascript">
+var el = CC.new("", {
+    x: 50,
+    y: 50,
+    w: 100,
+    h: 100
+});
+
+el.layers = {
+    sun: {
+        fill: { 
+            color: "yellow" 
+        },
+        offsetX: -10,
+        offsetY: -10
+    },
+    heart: {
+        fill: { 
+            color: "rgb(255,0,0)" 
+        }
+    },
+    grass: {
+        fill: { 
+            color: "#00ff00" 
+        },
+        offsetX: 10,
+        offsetY: 10
+    },
+    sea: {
+        fill: { 
+            color: "rgba(0, 0, 255, 0.5)" 
+        },
+        offsetX: 20,
+        offsetY: 20
+    }
+};
+
+CC.startLoop();
+</pre></td><td>
+<img src="http://i.imgur.com/KqN1AUv.png"/>  
+</td></tr></table>
