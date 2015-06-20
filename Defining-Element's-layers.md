@@ -111,12 +111,17 @@ var el = CC.new("", {
     y: 50
 });
 
-//W and H doesn't matter in this case, but you can provide them
+//W and H doesn't matter in this
+//case, but you can provide them
 //for other purposes if you want
 
 el.layers = {
     base: {
-        shape: [  [0,0], [100,100], [0,100]  ],
+        shape: [  
+            [0,0],
+            [100,100],
+            [0,100]
+        ],
         fill: { color: "purple"  }
     }
 };
