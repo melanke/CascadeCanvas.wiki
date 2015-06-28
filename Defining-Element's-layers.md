@@ -270,3 +270,43 @@ CC.startLoop();
 </pre></td><td>
 <img src="http://i.imgur.com/x1aWNP2.png"/>  
 </td></tr></table>
+
+#### Fill RadialGradient
+
+
+
+[Try this code](http://jsfiddle.net/rwp9awo1/8/)
+
+<table><tr><td><pre lang="javascript">
+var el = CC.new("", {
+    x: 50, y: 50, w: 200, h: 200
+});
+
+el.layers = {
+    lefty: {
+        fill: { 
+            radialGradient: {
+                0: "black",
+                "0.1": "red",
+                "0.9": "#600",
+                1: "gold",
+                innerCircle: {
+                    centerX: 60,
+                    centerY: 60,
+                    radius: 5
+                },
+                outerCircle: {
+                    centerX: 40,
+                    centerY: 40,
+                    radius: 50
+                }
+            }
+        }
+    }
+};
+
+CC.startLoop();
+</pre></td><td>
+<img src="http://i.imgur.com/77Ph7Cq.png"/>  
+</td></tr></table>
+
