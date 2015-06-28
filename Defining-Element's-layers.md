@@ -273,8 +273,6 @@ CC.startLoop();
 
 #### Fill RadialGradient
 
-
-
 [Try this code](http://jsfiddle.net/rwp9awo1/8/)
 
 <table><tr><td><pre lang="javascript">
