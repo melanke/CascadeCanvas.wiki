@@ -273,6 +273,8 @@ CC.startLoop();
 
 #### Fill RadialGradient
 
+`innerCircle` and `outerCircle` defines the positions of the points of the gradient, by default they are `{centerX: 50, centerY: 50, radius: 0}` and `{centerX: 50, centerY: 50, radius: 100}` respectively.
+
 [Try this code](http://jsfiddle.net/rwp9awo1/8/)
 
 <table><tr><td><pre lang="javascript">
